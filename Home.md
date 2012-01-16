@@ -1,3 +1,3 @@
 Welcome to the maven-s3-wagon wiki!
 
-[Permissions](Permissions)
+[/wiki/Permissions](Permissions)
