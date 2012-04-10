@@ -27,5 +27,5 @@ In the version of the AWS SDK used by the wagon (1.3.6) the allowed values for t
 
 <dl>
   <dt>Backwards Compatibility</dt>
-  <dd>Versions 1.1.9 and 1.1.10, used the tag "acl" instead of "filePermissions", but "acl" is now deprecated.  Versions 1.1.11+ maintain backwards compatibility and will use the "acl" tag if found, but will always defer to the "filePermissions" tag.</dd>
+  <dd>Versions 1.1.9 and 1.1.10, use the tag "acl" instead of "filePermissions", but "acl" is now deprecated.  Versions 1.1.11+ maintain backwards compatibility and will use the "acl" tag if found, but will always defer to the "filePermissions" tag.</dd>
 </dl>
