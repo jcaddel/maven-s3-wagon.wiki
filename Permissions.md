@@ -1,21 +1,21 @@
-Version 1.1.9+ supports configurable ACL's.  S3 objects are created with `PublicRead` by default, but that can be overridden through configuration.
+Version 1.1.11+ supports configurable ACL's.  S3 objects are created with `PublicRead` by default, but that can be overridden through configuration.
 
-Add `<acl></acl>` to the configuration for a server in settings.xml to change the default:
+Add `<filePermissions>` to the configuration for a server in settings.xml to change the default:
 
 For example:
 
     <server>
       <id>s3.snapshot</id>
       <configuration>
-        <acl>AuthenticatedRead</acl>
+        <filePermissions>AuthenticatedRead</filePermissions>
       </configuration>
     </server>
 
-The value for the `<acl>` parameter must be one of the enum values for 
+The value for the `<filePermissions>` parameter must be one of the enum values for 
 
     com.amazonaws.services.s3.model.CannedAccessControlList
 
-In the version of the AWS SDK used by the wagon (1.2.15) the allowed values for that enum are:
+In the version of the AWS SDK used by the wagon (1.3.6) the allowed values for that enum are:
 
      Private
      PublicRead
