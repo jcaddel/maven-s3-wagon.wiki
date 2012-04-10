@@ -24,3 +24,6 @@ In the version of the AWS SDK used by the wagon (1.3.6) the allowed values for t
      LogDeliveryWrite
      BucketOwnerRead
      BucketOwnerFullControl
+
+
+Note: Versions 1.1.9 and 1.1.10, used the tag `<acl>` instead of `<filePermissions>`.  The `<acl>` tag is now deprecated in favor of `<filePermissions>`.  Versions 1.1.11+ are backwards compatible and will use the `<acl>` tag if it is found, but it will be overridden with the value from `<filePermissions>`.
