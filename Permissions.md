@@ -1,4 +1,4 @@
-Version 1.1.11+ supports configurable ACL's.  S3 objects are created with `PublicRead` by default, but that can be overridden through configuration.
+Versions 1.1.11+ support configurable ACL's.  S3 objects are created with `PublicRead` by default, but that can be overridden through configuration.
 
 Add `<filePermissions>` to the configuration for a server in settings.xml to change the default:
 
