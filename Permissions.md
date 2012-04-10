@@ -25,9 +25,9 @@ In the version of the AWS SDK used by the wagon (1.3.6) the allowed values for t
      BucketOwnerRead
      BucketOwnerFullControl
 
-
-
-
-* Versions 1.1.9 and 1.1.10, used the tag `<acl>` instead of `<filePermissions>`.  
-* The `<acl>` tag is now deprecated in favor of `<filePermissions>`.  
-* Versions 1.1.11+ maintain backwards compatibility and will use the `<acl>` tag if found.
+<dl>
+  <dt>Backwards Compatibility</dt>
+  <dd>Versions 1.1.9 and 1.1.10, used the tag `<acl>` instead of `<filePermissions>`</dd>
+  <dd>The `<acl>` tag is now deprecated in favor of `<filePermissions>`</dd>
+<dd>Versions 1.1.11+ maintain backwards compatibility and will use the `<acl>` tag if found</dd>
+</dl>
