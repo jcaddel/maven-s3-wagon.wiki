@@ -1,6 +1,6 @@
 Configuring Maven to make use of the wagon is very simple.
 
-You will need to have three things from Amazon: S3 bucket name, AWS Access Key ID, AWS Secret Access Key
+You will need three things from Amazon: S3 bucket name, AWS Access Key ID, AWS Secret Access Key
 
 Add this to the build section of a pom:
 
