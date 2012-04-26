@@ -1,3 +1,5 @@
+Configuring Maven to make use of this wagon is very simple.
+
 Add this to the build section of a pom:
 
     <build>
