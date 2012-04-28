@@ -8,7 +8,7 @@ You will need 3 things from Amazon:
 
 Once you have that information follow these 3 steps to configure Maven to use the wagon.
 
-* Add this to the build section of a pom:
+1. Add this to the build section of a pom:
 
     <build>
      <extensions>
@@ -20,8 +20,7 @@ Once you have that information follow these 3 steps to configure Maven to use th
      </extensions>
     </build>
 
-
-* Add this to the distribution management section:
+2. Add this to the distribution management section:
 
     <distributionManagement>
      <site>
@@ -39,7 +38,7 @@ Once you have that information follow these 3 steps to configure Maven to use th
     </distributionManagement>
   
 
-* Add this to settings.xml
+3. Add this to settings.xml
 
     <servers>
      <server>
