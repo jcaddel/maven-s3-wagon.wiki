@@ -1,12 +1,14 @@
 Configuring Maven to make use of the wagon is very simple.
 
-You will need three things from Amazon: 
+You will need 3 things from Amazon: 
 
 * S3 bucket name
 * AWS Access Key ID
 * AWS Secret Access Key
 
-Add this to the build section of a pom:
+Once you have that information follow these 3 steps to configure Maven to use the wagon.
+
+* Add this to the build section of a pom:
 
     <build>
      <extensions>
@@ -19,7 +21,7 @@ Add this to the build section of a pom:
     </build>
 
 
-Add this to the distribution management section:
+* Add this to the distribution management section:
 
     <distributionManagement>
      <site>
@@ -37,7 +39,7 @@ Add this to the distribution management section:
     </distributionManagement>
   
 
-Add this to settings.xml
+* Add this to settings.xml
 
     <servers>
      <server>
