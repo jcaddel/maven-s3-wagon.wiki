@@ -1,4 +1,4 @@
-Configuring Maven to make use of the wagon is very simple.
+Configuring Maven to use the wagon is very simple.
 
 You will need 3 things from Amazon: 
 
