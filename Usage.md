@@ -38,7 +38,7 @@ Add this to the distribution management section:
     </distributionManagement>
   
 
-Add this to settings.xml
+Add this to `~/.m2/settings.xml`
 
     <servers>
      <server>
