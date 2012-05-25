@@ -25,7 +25,7 @@ Add this to the distribution management section:
     <distributionManagement>
      <site>
       <id>s3.site</id>
-      <url>s3://[AWS Bucket Name]/site</url>
+      <url>s3://[S3 Bucket Name]/site</url>
      </site>
      <repository>
       <id>s3.release</id>
