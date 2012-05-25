@@ -29,11 +29,11 @@ Add this to the distribution management section:
      </site>
      <repository>
       <id>s3.release</id>
-      <url>s3://[AWS Bucket Name]/release</url>
+      <url>s3://[S3 Bucket Name]/release</url>
      </repository>
      <snapshotRepository>
       <id>s3.snapshot</id>
-      <url>s3://[AWS Bucket Name]/snapshot</url>
+      <url>s3://[S3 Bucket Name]/snapshot</url>
      </snapshotRepository>
     </distributionManagement>
   
