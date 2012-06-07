@@ -64,7 +64,7 @@ If things are setup correctly, typing `$ mvn deploy` will upload artifacts and p
     [INFO] Logged in - maven.kuali.org
     Uploading: s3://maven.kuali.org/snapshot/org/kuali/common/kuali-example/1.0.0/kuali-example-1.0.0.jar
     [INFO] Logged off - maven.kuali.org
-    [INFO] Transfers: 16 Time: 2.921s Amount: 7.6k Throughput: 2.6 kB/s
+    [INFO] Transfers: 1 Time: 2.921s Amount: 7.6M Throughput: 2.6 MB/s
     [INFO] ------------------------------------------------------------------------
     [INFO] BUILD SUCCESS
     [INFO] ------------------------------------------------------------------------
