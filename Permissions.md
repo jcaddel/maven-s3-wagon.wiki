@@ -11,7 +11,7 @@ For example:
       </configuration>
     </server>
 
-This configuration restricts access to those who have been explicitly granted access.  The general public are not allowed to view them.
+The above configuration restricts access to those who have been explicitly granted access.  The general public are not allowed to view them.
 
 The value for the `<filePermissions>` parameter must be one of the enum values for 
 
