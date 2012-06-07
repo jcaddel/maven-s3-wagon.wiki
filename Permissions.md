@@ -11,7 +11,7 @@ For example:
       </configuration>
     </server>
 
-The above configuration restricts access to those who have been explicitly granted access.  The general public are not allowed to view them.
+The above configuration prevents the general public from accessing files uploaded by Maven.   Only users who have been granted access to your bucket can view them.
 
 The value for the `<filePermissions>` parameter must be one of the enum values for 
 
