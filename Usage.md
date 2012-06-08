@@ -58,7 +58,7 @@ Add this to `~/.m2/settings.xml`
      </server>
     </server>
 
-If things are setup correctly, typing `$ mvn deploy` will upload artifacts and produce output similar to this:
+If things are setup correctly, `$ mvn deploy` will upload artifacts and produce output similar to this:
 
     [INFO] --- maven-deploy-plugin:2.7:deploy (default-deploy) @ kuali-example ---
     [INFO] Logged in - maven.kuali.org
