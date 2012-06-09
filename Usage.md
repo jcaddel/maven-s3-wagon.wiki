@@ -62,7 +62,7 @@ If things are setup correctly, `$ mvn deploy` will upload artifacts and produce 
 
     [INFO] --- maven-deploy-plugin:2.7:deploy (default-deploy) @ kuali-example ---
     [INFO] Logged in - maven.kuali.org
-    Uploading: s3://maven.kuali.org/snapshot/org/kuali/common/kuali-example/1.0.0/kuali-example-1.0.0.jar
+    Uploading: s3://maven.kuali.org/release/org/kuali/common/kuali-example/1.0.0/kuali-example-1.0.0.jar
     [INFO] Logged off - maven.kuali.org
     [INFO] Transfers: 1 Time: 2.921s Amount: 7.6M Throughput: 2.6 MB/s
     [INFO] ------------------------------------------------------------------------
