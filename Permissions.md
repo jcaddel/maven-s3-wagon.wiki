@@ -1,6 +1,6 @@
 Versions 1.1.11+ support configurable permissions.  Files are uploaded with the permission `PublicRead` by default, but that can be overridden through configuration.
 
-Add `<filePermissions>` to the configuration for a server in settings.xml to change the default:
+Add `<filePermissions>` to the configuration for a server in `~/.m2/settings.xml` to change the default:
 
 For example:
 
