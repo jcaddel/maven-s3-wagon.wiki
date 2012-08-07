@@ -56,7 +56,7 @@ Add this to `~/.m2/settings.xml`
       <username>[AWS Access Key ID]</username>
       <password>[AWS Secret Access Key]</password>
      </server>
-    </server>
+    </servers>
 
 If things are setup correctly, `$ mvn deploy` will produce output similar to this:
 
