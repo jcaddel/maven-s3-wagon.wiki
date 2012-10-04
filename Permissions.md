@@ -33,4 +33,4 @@ Until [this patch](http://jira.codehaus.org/browse/MOJO-1831) gets applied, cust
 ### Backwards Compatibility
 Versions 1.1.9 and 1.1.10, use the tag `<acl>` instead of `<filePermissions>`, but `<acl>` is now deprecated.  Version 1.1.11+ maintains backwards compatibility and will use the `<acl>` tag if found, but always defers to the `<filePermissions>` tag.
 
-Versions prior to 1.1.15 required that the bucket the `maven-s3-wagon` was accessing be created by the same user the wagon was authenticating as.  This is no longer the case.  Buckets can be created by any user as long as `read/write/list` permissions are granted to the user the `maven-s3-wagon` authenticates as.
+Versions prior to 1.1.15 required the bucket accessed by the `maven-s3-wagon` to be created by the same user the wagon was authenticating as.  This is no longer the case.  Buckets can be created by any user as long as `read/write/list` permissions are granted to the user the `maven-s3-wagon` authenticates as.
