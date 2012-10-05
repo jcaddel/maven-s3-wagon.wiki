@@ -31,6 +31,7 @@ In the version of the AWS SDK used by the wagon (1.3.8) the allowed values for t
 Until [this patch](http://jira.codehaus.org/browse/MOJO-1831) gets applied, custom permissions do not work when using the [Codehaus version](http://mojo.codehaus.org/wagon-maven-plugin/) of the wagon-maven-plugin.  However, the [Kuali version](http://site.origin.kuali.org/maven/plugins/wagon-maven-plugin/1.0.3/plugin-info.html) contains the patch and supports custom ACL's.
 
 ### Backwards Compatibility
+Versions prior to 1.1.15 needed the S3 bucket to have been created by the same user the wagon authenticates with.  This is no longer the case.  Buckets can be created by any user as long as `read/write/list` permissions are granted to the user the `maven-s3-wagon` authenticates with.
+
 Versions 1.1.9 and 1.1.10, use the tag `<acl>` instead of `<filePermissions>`, but `<acl>` is now deprecated.  Version 1.1.11+ maintains backwards compatibility and will use the `<acl>` tag if found, but always defers to the `<filePermissions>` tag.
 
-Versions prior to 1.1.15 required the bucket accessed by the `maven-s3-wagon` to be created by the same user the wagon authenticates with.  This is no longer the case.  Buckets can be created by any user as long as `read/write/list` permissions are granted to the user the `maven-s3-wagon` authenticates with.
