@@ -17,7 +17,7 @@ The value for the `<filePermissions>` parameter must be one of the enum values f
 
     com.amazonaws.services.s3.model.CannedAccessControlList
 
-In the version of the AWS SDK used by the wagon (1.3.8) the allowed values for that enum are:
+In the version of the AWS SDK used by the wagon (1.3.22) the allowed values for that enum are:
 
      Private
      PublicRead
