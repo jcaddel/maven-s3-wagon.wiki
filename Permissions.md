@@ -1,4 +1,4 @@
-Files are uploaded with the permission `PublicRead` by default, but permissions can be overridden through configuration.
+Files are uploaded with the permission `PublicRead` by default, but that can be overridden through configuration.
 
 Add `<filePermissions>` to the configuration for a server in `~/.m2/settings.xml` to change the default:
 
