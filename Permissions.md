@@ -1,4 +1,4 @@
-Versions 1.1.11+ support configurable permissions.  Files are uploaded with the permission `PublicRead` by default, but that can be overridden through configuration.
+Files are uploaded with the permission `PublicRead` by default, but the default can be overridden through configuration.
 
 Add `<filePermissions>` to the configuration for a server in `~/.m2/settings.xml` to change the default:
 
@@ -34,4 +34,6 @@ Until [this patch](http://jira.codehaus.org/browse/MOJO-1831) gets applied, cust
 Versions prior to 1.1.15 needed the S3 bucket to have been created by the same user the wagon authenticates with.  This is no longer the case.  Buckets can be created by any user as long as `read/write/list` permissions are granted to the user the `maven-s3-wagon` authenticates with.
 
 Versions 1.1.9 and 1.1.10, use the tag `<acl>` instead of `<filePermissions>`, but `<acl>` is now deprecated.  Version 1.1.11+ maintains backwards compatibility and will use the `<acl>` tag if found, but always defers to the `<filePermissions>` tag.
+
+Versions prior to 1.1.9 always upload files with the hard coded permission `PublicRead`.
 
