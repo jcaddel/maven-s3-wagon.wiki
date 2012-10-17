@@ -13,7 +13,9 @@ For example:
 
 `AuthenticatedRead` will prevent the general public from accessing files uploaded by Maven.   Only users who have been granted access to your bucket will be able to view them.
 
-The value for the `<filePermissions>` parameter must be one of the enum values for [`com.amazonaws.services.s3.model.CannedAccessControlList`](http://docs.amazonwebservices.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/s3/model/CannedAccessControlList.html)
+The value for the `<filePermissions>` parameter must be one of the enum values for 
+
+    com.amazonaws.services.s3.model.CannedAccessControlList
 
 The allowed values for that enum are:
 
