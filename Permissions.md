@@ -15,7 +15,7 @@ For example:
 
 The value for the `<filePermissions>` parameter must be one of the enum values for 
 
-    com.amazonaws.services.s3.model.CannedAccessControlList
+    [com.amazonaws.services.s3.model.CannedAccessControlList](http://docs.amazonwebservices.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/s3/model/CannedAccessControlList.html)
 
 The allowed values for that enum are:
 
