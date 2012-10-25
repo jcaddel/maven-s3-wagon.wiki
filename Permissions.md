@@ -33,7 +33,7 @@ Until [this patch](http://jira.codehaus.org/browse/MOJO-1831) gets applied, cust
 ### Backwards Compatibility
 Versions prior to 1.1.15 need the S3 bucket to have been created by the same user the `maven-s3-wagon` authenticates with.  This is no longer the case.  Buckets can be created by any user as long as the `maven-s3-wagon` has `read/write/list` permissions.
 
-Versions 1.1.9 and 1.1.10, use the tag `<acl>` instead of `<filePermissions>`, but `<acl>` is now deprecated.  Version 1.1.11+ maintains backwards compatibility and will use the `<acl>` tag if found, but always defers to the `<filePermissions>` tag.
+Versions 1.1.9 and 1.1.10, use the tag `<acl>` instead of `<filePermissions>`, but `<acl>` is now deprecated.  Backwards compatibility is maintained by using the `<acl>` tag if it is present, but always deferring to the `<filePermissions>` tag.
 
 Versions prior to 1.1.9 always upload files with the hard coded permission `PublicRead`.
 
