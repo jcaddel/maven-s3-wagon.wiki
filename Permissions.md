@@ -13,11 +13,7 @@ For example:
 
 `AuthenticatedRead` will prevent the general public from accessing files uploaded by Maven.   Only users who have been granted access to your bucket will be able to view them.
 
-The value for the `<filePermissions>` parameter must be one of the enum values for 
-
-    com.amazonaws.services.s3.model.CannedAccessControlList
-
-The allowed values for that enum are:
+The allowed values for `<filePermissions>` are:
 
      Private
      PublicRead
@@ -26,6 +22,8 @@ The allowed values for that enum are:
      LogDeliveryWrite
      BucketOwnerRead
      BucketOwnerFullControl
+
+See `[CannedAccessControlList](http://docs.amazonwebservices.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/s3/model/CannedAccessControlList.html)` for details.
 
 ### Maven Wagon Plugin
 Until [this patch](http://jira.codehaus.org/browse/MOJO-1831) gets applied, custom permissions do not work when using the [Codehaus version](http://mojo.codehaus.org/wagon-maven-plugin/) of the wagon-maven-plugin.  However, the [Kuali version](http://site.origin.kuali.org/maven/plugins/wagon-maven-plugin/1.0.3/plugin-info.html) contains the patch and supports custom ACL's.
