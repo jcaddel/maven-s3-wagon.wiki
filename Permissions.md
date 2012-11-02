@@ -11,7 +11,7 @@ For example:
       </configuration>
     </server>
 
-`AuthenticatedRead` will prevent the general public from accessing files uploaded by Maven.   Only users who have been granted access to your bucket will be able to view them.
+`AuthenticatedRead` prevents the general public from accessing files uploaded by Maven.   Only users who have been granted access to your bucket will be able to view them.
 
 The allowed values for `<filePermissions>` are:
 
