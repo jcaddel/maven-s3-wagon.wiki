@@ -11,7 +11,7 @@ For example:
       </configuration>
     </server>
 
-`AuthenticatedRead` prevents the general public from downloading files uploaded by the `maven-s3-wagon`.   Only users who have been granted access to your bucket will be able to download files.
+`AuthenticatedRead` prevents the general public from accessing files uploaded by the `maven-s3-wagon`.   Only users who have been granted access to your bucket will be able to access files.
 
 The allowed values for `<filePermissions>` are:
 
