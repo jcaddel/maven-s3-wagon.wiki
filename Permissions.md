@@ -11,7 +11,7 @@ For example:
       </configuration>
     </server>
 
-The permission `AuthenticatedRead` prevents the general public from accessing your files.  Only those you allow will have access.
+The permission `AuthenticatedRead` prevents the general public from accessing your files.  Only those you permit will have access.
 
 The allowed values for `<filePermissions>` are:
 
