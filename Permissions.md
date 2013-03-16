@@ -11,7 +11,7 @@ For example:
       </configuration>
     </server>
 
-The permission `AuthenticatedRead` prevents the general public from accessing your files.  Only users who have been given access to your bucket will have access.
+The permission `AuthenticatedRead` prevents the general public from accessing your files.  Only people who have been given access to your bucket will have access.
 
 The allowed values for `<filePermissions>` are:
 
