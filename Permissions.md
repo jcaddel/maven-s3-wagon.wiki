@@ -23,7 +23,7 @@ The allowed values for `<filePermissions>` are:
      BucketOwnerRead
      BucketOwnerFullControl
 
-See [`com.amazonaws.services.s3.model.CannedAccessControlList`](http://docs.amazonwebservices.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/s3/model/CannedAccessControlList.html) for details on what each value means.
+The javadoc for [`CannedAccessControlList`](http://docs.amazonwebservices.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/s3/model/CannedAccessControlList.html) has details on what each value means.
 
 ### Maven Wagon Plugin
 Until [this patch](http://jira.codehaus.org/browse/MOJO-1831) gets applied, custom permissions do not work when using the [Codehaus version](http://mojo.codehaus.org/wagon-maven-plugin/) of the wagon-maven-plugin.  However, the [Kuali version](http://site.origin.kuali.org/maven/plugins/wagon-maven-plugin/1.0.3/plugin-info.html) contains the patch and supports custom ACL's.
