@@ -6,9 +6,7 @@ For example:
 
     <server>
       <id>s3.snapshot</id>
-      <configuration>
-        <filePermissions>AuthenticatedRead</filePermissions>
-      </configuration>
+      <filePermissions>AuthenticatedRead</filePermissions>
     </server>
 
 The permission `AuthenticatedRead` prevents the general public from accessing your files.  Only authorized users will have access.
