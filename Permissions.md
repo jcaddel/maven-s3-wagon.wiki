@@ -24,7 +24,7 @@ The allowed values for `<filePermissions>` are:
 The javadoc for [`CannedAccessControlList`](http://docs.amazonwebservices.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/s3/model/CannedAccessControlList.html) has details on what each value means.
 
 ### Maven Wagon Plugin
-Until [this patch](http://jira.codehaus.org/browse/MOJO-1831) gets applied, custom permissions do not work when using the [Codehaus version](http://mojo.codehaus.org/wagon-maven-plugin/) of the wagon-maven-plugin.  However, the [Kuali version](http://site.origin.kuali.org/maven/plugins/wagon-maven-plugin/1.0.3/plugin-info.html) contains the patch and supports custom ACL's.
+Until [this patch](http://jira.codehaus.org/browse/MOJO-1831) gets applied, custom permissions do not work when using the [Codehaus version](http://mojo.codehaus.org/wagon-maven-plugin/) of the wagon-maven-plugin.  However, the [Kuali version](http://site.origin.kuali.org/maven/plugins/wagon-maven-plugin/1.0.3/plugin-info.html) contains the patch and supports custom permissions.
 
 ### Backwards Compatibility
 Versions prior to 1.1.15 need the S3 bucket to have been created by the same user the `maven-s3-wagon` authenticates with.  This is no longer the case.  Buckets can be created by any user as long as the `maven-s3-wagon` has `read/write/list` permissions.
