@@ -38,7 +38,7 @@ Add this to the distribution management section:
     </distributionManagement>
   
 
-Add this to `~/.m2/settings.xml`
+Add this to `~/.m2/settings.xml` or [use one of the other 3 authentication techniques](https://github.com/jcaddel/maven-s3-wagon/wiki/Authentication)
 
     <servers>
      <server>
