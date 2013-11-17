@@ -1,8 +1,8 @@
 Version's 1.2.0+ of the wagon support 4 methods for authenticating with Amazon S3.
 
-1. System Properties: `aws.accessKeyId` and `aws.secretKey`
-2. Environment Variables: `AWS_ACCESS_KEY_ID` and `AWS_SECRET_KEY`
-3. `~/.m2/settings.xml`
+System Properties: `aws.accessKeyId` and `aws.secretKey`
+Environment Variables: `AWS_ACCESS_KEY_ID` and `AWS_SECRET_KEY`
+`~/.m2/settings.xml`
 Add this to `~/.m2/settings.xml`
 
     <servers>
@@ -22,4 +22,5 @@ Add this to `~/.m2/settings.xml`
       <password>[AWS Secret Access Key]</password>
      </server>
     </servers>
-4. IAM Role as described here - http://docs.aws.amazon.com/AWSSdkDocsJava/latest/DeveloperGuide/java-dg-roles.html
+
+IAM Role as described here - http://docs.aws.amazon.com/AWSSdkDocsJava/latest/DeveloperGuide/java-dg-roles.html
