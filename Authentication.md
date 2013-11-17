@@ -5,12 +5,6 @@ Version's 1.2.0+ of the wagon support 4 methods for authenticating with Amazon S
 3. `~/.m2/settings.xml`
 
     <servers>
-     <server>
-      <id>s3.snapshot</id>
-      <username>[AWS Access Key ID]</username>
-      <password>[AWS Secret Access Key]</password>
-     </server>
-    </servers>
 
 4. [IAM Role](http://docs.aws.amazon.com/AWSSdkDocsJava/latest/DeveloperGuide/java-dg-roles.html) - This is quite convenient when the wagon is running on an EC2 instance.
 
