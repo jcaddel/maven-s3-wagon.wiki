@@ -4,18 +4,7 @@ Version's 1.2.0+ of the wagon support 4 methods for authenticating with Amazon S
 2. Environment Variables: `AWS_ACCESS_KEY_ID` + `AWS_SECRET_KEY`
 3. `~/.m2/settings.xml`
 
-
     <servers>
-     <server>
-      <id>s3.site</id>
-      <username>[AWS Access Key ID]</username>
-      <password>[AWS Secret Access Key]</password>
-     </server>
-     <server>
-      <id>s3.release</id>
-      <username>[AWS Access Key ID]</username>
-      <password>[AWS Secret Access Key]</password>
-     </server>
      <server>
       <id>s3.snapshot</id>
       <username>[AWS Access Key ID]</username>
