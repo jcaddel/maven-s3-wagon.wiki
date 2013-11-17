@@ -18,4 +18,4 @@ Beginning with version 1.2.0, the wagon supports 4 methods for authenticating wi
 
 4 - [IAM Role](http://docs.aws.amazon.com/AWSSdkDocsJava/latest/DeveloperGuide/java-dg-roles.html) - This is quite convenient when the wagon is running on an EC2 instance.
 
-The priority used when searching for credentials is the same as the order listed on this page.  For example, if a set of credentials is found in the system properties, the next three areas are never checked.
+The priority used when searching for credentials is the same as the order listed on this page.  For example, if a set of credentials is found in the system properties, the next three areas are never checked.  If no credentials can be found in any of the four areas an exception is thrown.
