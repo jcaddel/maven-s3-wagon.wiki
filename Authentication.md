@@ -1,4 +1,4 @@
-Beginning with version 1.2.0, the wagon supports 4 methods for authenticating with Amazon S3.
+Beginning with version 1.2.1, the wagon supports 4 methods for authenticating with Amazon S3.
 
 1 - System Properties: `aws.accessKeyId` + `aws.secretKey`
 
