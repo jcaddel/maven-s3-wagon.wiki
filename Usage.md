@@ -2,7 +2,7 @@ Configuring Maven to use the wagon is very simple.
 
 You will need 3 things from Amazon: 
 
-1. S3 bucket name - For example, the Kuali S3 bucket is called - `maven.kuali.org`
+1. S3 bucket name - For example, the [Kuali](http://www.kuali.org/) S3 bucket is called - `maven.kuali.org`
 2. AWS Access Key ID - For example - `JKCAIZQRXJVCMWNYAZ2Q` - for reference only, not a real id.
 3. AWS Secret Access Key - For example - `aIKJN9sL9cu3GsHoti0mqcbH4NNLDCthsn0lms1x` - for reference only,  not a real secret key.
 
